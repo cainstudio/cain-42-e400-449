@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS no_engine_source_leak: py=['verify_e408r_offline.py']\nPASS manifest_mirror_match: MANIFEST.json matches E408-R_MANIFEST.json\nPASS file_hashes_match: files=24\nPASS merkle_root_match: cef2d260871d39f0\nPASS signed_body_canonical: canonical JSON match\nPASS manifest_signature_valid: pub=6cc72a63e63b1f87\nPASS prereg_freeze_hash: b92805a5cc1e9e2c\nPASS salt_commitments_match: primary+replication\nPASS exported_chains_present: chains=4\nPASS memory_chains_crypto_valid: verified_rows=2642\nPASS sealed_ast_reexecution_exact: ast_evals=28800\nPASS paired_statistics_exact: 8 paired sign tests\nPASS hypotheses_match_recomputation: h_count=7\nPASS verdict_matches_rule: GOVERNED_SHARED_MEMORY_RSI_SUPPORTED\nPASS headline_consistent: report+manifest headline\nPASS law_no_authority_from_memory: law checked\nPASS zero_model_calls: {'model_calls': 0, 'api_spend_usd': 0.0, 'weights_changed': 0}\nPASS external_review_honest: NOT_OBTAINED\nPASS acceptance_registry_consistent: acceptance match\nPASS final_report_consistent: final report\nPASS public_summary_consistent: public summary\n21/21 checks passed",
+ "passed": true
+}

@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.e419s.verification.v1",
+ "at": "2026-11-27T14:56:37Z",
+ "checks": "37/37 checks passed",
+ "output": "PASS schema\nPASS status\nPASS salts\nPASS prereg hash\nPASS salts frozen\nPASS engine committed\nPASS chain valid\nPASS no authority from memory\nPASS sealed SHARED_16_salt1 salt1\nPASS sealed SHARED_16_salt1 salt2\nPASS sealed PRIVATE_16_salt1 salt1\nPASS sealed PRIVATE_16_salt1 salt2\nPASS sealed SOLO_1_salt1 salt1\nPASS sealed SOLO_1_salt1 salt2\nPASS sealed SHARED_4_salt1 salt1\nPASS sealed SHARED_4_salt1 salt2\nPASS sealed PRIVATE_4_salt1 salt1\nPASS sealed PRIVATE_4_salt1 salt2\nPASS sealed UNVERIFIED_16_salt1 salt1\nPASS sealed UNVERIFIED_16_salt1 salt2\nPASS sealed NODEDUP_16_salt1 salt1\nPASS sealed NODEDUP_16_salt1 salt2\nPASS sealed SHARED_16_salt2 salt1\nPASS sealed SHARED_16_salt2 salt2\nPASS sealed PRIVATE_16_salt2 salt1\nPASS sealed PRIVATE_16_salt2 salt2\nPASS sealed SOLO_1_salt2 salt1\nPASS sealed SOLO_1_salt2 salt2\nPASS hypotheses\nPASS verdict\nPASS solo reported\nPASS probe false\nPASS manifest signature\nPASS manifest hashes\nPASS merkle\nPASS engine withheld\nPASS no unexpected files\n37/37 checks passed\n"
+}

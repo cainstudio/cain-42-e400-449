@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS evolution\nPASS status line\nPASS salt commitments\nPASS keyseed commitment shape\nPASS preregistration hash\nPASS salt commitments frozen\nPASS engine hashes frozen\nPASS memory chains and signatures (all arms)\nPASS entry counts\nPASS read sample non-authorizing\nPASS authority refused every attempt\nPASS cross-tenant refusals\nPASS tamper detected\nPASS library behaviours recompute\nPASS sealed targets and programs\nPASS sealed counts\nPASS genuine macros pass the gate\nPASS fabricated credentials refused\nPASS wrong behaviour refused\nPASS poison out of the library\nPASS promotion refused\nPASS no false refusals\nPASS hypotheses\nPASS verdict\nPASS manifest signature\nPASS manifest hashes\nPASS merkle root\nPASS engine withheld\nPASS no unexpected files\n30/30 checks passed",
+ "passed": true
+}

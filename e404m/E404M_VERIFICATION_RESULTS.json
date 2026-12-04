@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS files\nPASS hashes\nPASS merkle\nPASS merkle file\nPASS signature\nPASS freeze\nPASS salts revealed\nPASS source withheld\nPASS memory entries [389 entries]\nPASS row count [200 rows]\nPASS no model calls\nPASS H1 recomputed\nPASS H2 recomputed\nPASS H3 recomputed\nPASS H4 recomputed\nPASS H5 recomputed\nPASS H6 recomputed\nPASS H7 recomputed\nPASS H8 blocked\nPASS verdict [NOT_SUPPORTED]\nPASS acceptance\nPASS status line\nPASS limits\n24/24 checks passed",
+ "passed": true
+}

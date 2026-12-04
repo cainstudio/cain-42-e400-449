@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e419s.public_check.v1",
+ "checks": [
+  {
+   "name": "https://cainstudio.online page 200",
+   "ok": true
+  },
+  {
+   "name": "https://cainstudio.online snapshot",
+   "ok": true
+  },
+  {
+   "name": "https://mcpgate.online page 200",
+   "ok": true
+  },
+  {
+   "name": "https://mcpgate.online snapshot",
+   "ok": true
+  },
+  {
+   "name": "https://clawx.click page 200",
+   "ok": true
+  },
+  {
+   "name": "https://clawx.click snapshot",
+   "ok": true
+  },
+  {
+   "name": "https://vicentenoriega-cain-42.static.hf.space page 200",
+   "ok": true
+  },
+  {
+   "name": "https://vicentenoriega-cain-42.static.hf.space snapshot",
+   "ok": true
+  },
+  {
+   "name": "https://cainstudio.online block under portal",
+   "ok": true
+  },
+  {
+   "name": "https://mcpgate.online block under portal",
+   "ok": true
+  },
+  {
+   "name": "https://clawx.click block under portal",
+   "ok": true
+  },
+  {
+   "name": "claim present",
+   "ok": true
+  }
+ ],
+ "passed": 12,
+ "total": 12
+}

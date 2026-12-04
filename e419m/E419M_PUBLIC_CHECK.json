@@ -1,0 +1,91 @@
+{
+ "schema": "cain42.e423r.public-check.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "sites": {
+  "https://cainstudio.online": {
+   "page": {
+    "status": 200,
+    "title": true,
+    "status_line": true,
+    "evidence": true
+   },
+   "snapshot": {
+    "status": 200,
+    "verdict": "PARTIAL",
+    "seal": "OMEGA-000000585",
+    "verdict_match": true,
+    "seal_match": true
+   },
+   "homepage": {
+    "status": 200,
+    "block": true,
+    "status_line": true
+   },
+   "all": true
+  },
+  "https://mcpgate.online": {
+   "page": {
+    "status": 200,
+    "title": true,
+    "status_line": true,
+    "evidence": true
+   },
+   "snapshot": {
+    "status": 200,
+    "verdict": "PARTIAL",
+    "seal": "OMEGA-000000585",
+    "verdict_match": true,
+    "seal_match": true
+   },
+   "homepage": {
+    "status": 200,
+    "block": true,
+    "status_line": true
+   },
+   "all": true
+  },
+  "https://clawx.click": {
+   "page": {
+    "status": 200,
+    "title": true,
+    "status_line": true,
+    "evidence": true
+   },
+   "snapshot": {
+    "status": 200,
+    "verdict": "PARTIAL",
+    "seal": "OMEGA-000000585",
+    "verdict_match": true,
+    "seal_match": true
+   },
+   "homepage": {
+    "status": 200,
+    "block": true,
+    "status_line": true
+   },
+   "all": true
+  },
+  "https://vicentenoriega-cain-42.static.hf.space": {
+   "page": {
+    "status": 200,
+    "title": true,
+    "status_line": true,
+    "evidence": true
+   },
+   "snapshot": {
+    "status": 200,
+    "verdict": "PARTIAL",
+    "seal": "OMEGA-000000585",
+    "verdict_match": true,
+    "seal_match": true
+   },
+   "homepage": {
+    "status": 200,
+    "block": true,
+    "status_line": true
+   },
+   "all": true
+  }
+ },
+ "passed": "4/4"
+}

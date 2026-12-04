@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.e419m.salt-commitment.v1",
+ "at": "2026-11-27T14:17:50Z",
+ "salt_sha256": {
+  "primary": "de27ac3dd686fac10d61a1827ed878ef4e7ff007c4f09ae047aef38133b3a70d",
+  "replication": "7cbe76760eb2bb221b3b00c5074466609f285dabb3373923c6894863e96f9c5e"
+ },
+ "combined_sha256": "272254e8e81ba36a42c276929f2afa76bbd631d9b0f32a40b4d70186646c7f28",
+ "note": "the salts are recorded here and published with the run; the commitment is what was frozen"
+}

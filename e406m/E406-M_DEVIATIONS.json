@@ -1,0 +1,26 @@
+{
+ "schema": "cain42.e406m.deviations.v1",
+ "evolution": "E406-M",
+ "deviations": [
+  {
+   "id": "D1",
+   "when": "pre-result",
+   "text": "The heuristic control returned a policy index where the caller expected a menu position; the smoke run raised IndexError. Fixed before any model call. The v1 freeze is preserved by this note and the engine hashes were re-frozen; no world, arm, hypothesis or threshold changed."
+  },
+  {
+   "id": "D0",
+   "when": "pre-result",
+   "text": "The study was first written as E403-M. A concurrent session had already claimed E403-M and overwrote the run module. No result from this design existed. The study was re-created as E406-M in a dedicated namespace with fresh salts; the E403-M package and artifacts were left to their owner."
+  },
+  {
+   "id": "D2",
+   "when": "pre-result",
+   "text": "The real local-model arm (SmolLM2-135M) could not run at usable speed: host load average ~50 on 8 cores, one batch exceeded two minutes. The model arm is BLOCKED and not claimed; the study runs scripted deterministic analysts with 0 model calls. The causal question is unchanged."
+  },
+  {
+   "id": "D3",
+   "when": "exploratory",
+   "text": "Two exploratory pilots are preserved (E406-M_RUN_REPORT.pilot.json, .pilot2.json). Pilot 1's liar claimed a near-incumbent candidate, so believing it was almost harmless. Pilot 2 used an oracle liar but each arm drew its own menu stream, making the liar comparison unpaired. The confirmatory design uses an oracle liar and a shared menu stream, with fresh salts."
+  }
+ ]
+}

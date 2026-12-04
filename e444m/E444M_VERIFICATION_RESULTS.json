@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS  manifest_signature  5f121acca6323296\nPASS  file_hashes  7 files\nPASS  merkle_root  9e12e71eaaca8bac\nPASS  preregistration_frozen  f58ff11e626d66e7\nPASS  salt_commitments  primary, replication\nPASS  status_line  AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL\nPASS  no_model_no_spend  0 calls, $0\nPASS  recompute_audit_simulation  0 mismatches\nPASS  recompute:H1  primary=PASS\nPASS  recompute:H2  primary=PASS\nPASS  recompute:H3  primary=PASS\nPASS  recompute:H4  primary=PASS\nPASS  recompute:H5  primary=PASS\nPASS  recompute:H6  replication=PASS\nPASS  external_review_blocked  BLOCKED\nPASS  verdict_rule  COMMITTED_RANDOM_AUDIT_SUPPORTED (expected COMMITTED_RANDOM_AUDIT_SUPPORTED)\n\n16/16 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "passed": true
+}

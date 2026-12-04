@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS  manifest_signature  61ddaecfd3a11bf4\nPASS  file_hashes  6 files\nPASS  merkle_root  5cd8933a3e3e65f3\nPASS  preregistration_frozen  140ebebdafe549b2\nPASS  status_line  AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL\nPASS  no_model_no_spend  0 calls, $0\nPASS  recompute:H1  16/16 ALLOWED\nPASS  recompute:H2  16/16 Merkle match\nPASS  recompute:H3  8 conditions, cited=['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'C8']\nPASS  recompute:H4  4 negatives bound to a sealed bundle\nPASS  recompute:H5  every condition has a falsifier\nPASS  external_review_blocked  BLOCKED\nPASS  source_index_pinned  9d97da3ed88b3aba\nPASS  verdict_rule  GOVERNED_COLLECTIVE_CORRECTNESS_DOCKET_VERIFIED (expected GOVERNED_COLLECTIVE_CORRECTNESS_DOCKET_VERIFIED)\n\n14/14 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "passed": true
+}

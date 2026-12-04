@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS manifest signature\nPASS merkle root\nPASS file present: E420M_RUN_REPORT.json\nPASS file present: E420M_PREREGISTRATION.json\nPASS file present: E420M_PREREGISTRATION_FREEZE.json\nPASS file present: SALTS.json\nPASS file present: E420M_SEALED.json\nPASS file present: E420M_MEMORY_EXPORT.json\nPASS prereg freeze hash\nPASS salt commitments\nPASS salts match report\nPASS no model calls\nPASS sealed rates recomputed\nPASS H1 recomputed\nPASS H2 recomputed\nPASS H3 recomputed\nPASS memory signatures\nPASS memory chains\nPASS memory entries exported\nPASS H4 primary: unverified admits the lie\nPASS H4 primary: verified arms clean\nPASS H4 primary: report agrees\nPASS H4 replication: unverified admits the lie\nPASS H4 replication: verified arms clean\nPASS H4 replication: report agrees\nPASS H4 recomputed\nPASS H5 recomputed\nPASS H6 replication recomputed\nPASS verdict rule\nPASS no engine source in bundle\nE420M VERIFIER: 30/30 PASS",
+ "passed": true
+}

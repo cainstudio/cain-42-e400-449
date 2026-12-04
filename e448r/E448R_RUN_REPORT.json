@@ -1,0 +1,130 @@
+{
+ "schema": "cain42.e448r.run.v1",
+ "evolution": "E448-R",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T21:31:29Z",
+ "verdict": "NOT_SUPPORTED",
+ "hypotheses": {
+  "H1_memory_compounds": {
+   "verdict": "NOT_SUPPORTED",
+   "shared": 0.25,
+   "isolated": 0.2083
+  },
+  "H2_memory_concentrates": {
+   "verdict": "NOT_SUPPORTED",
+   "shared": 0.1609,
+   "isolated": 0.1546
+  },
+  "H3_exploration_quota": {
+   "verdict": "NOT_SUPPORTED",
+   "coverage": 0.5,
+   "concentration": 0.2143,
+   "unique": 85
+  },
+  "H4_replication": {
+   "verdict": "NOT_SUPPORTED",
+   "replication_shared": 0.375,
+   "replication_isolated": 0.2917,
+   "replication_explore_conc": 0.2857
+  },
+  "H5_external_review": {
+   "verdict": "BLOCKED",
+   "status": "NOT_OBTAINED"
+  }
+ },
+ "headline": {
+  "shared_cov": 0.25,
+  "isolated_cov": 0.2083,
+  "shared_conc": 0.1609,
+  "isolated_conc": 0.1546,
+  "explore_cov": 0.5,
+  "explore_conc": 0.2143,
+  "shared_unique": 86,
+  "explore_unique": 85,
+  "isolated_unique": 89,
+  "verdict": "NOT_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "summary": {
+  "primary": {
+   "ISOLATED": {
+    "arm": "ISOLATED",
+    "coverage": 0.2083,
+    "unique": 89,
+    "library": 96,
+    "proposals": 96,
+    "concentration": 0.1546,
+    "referenced": 97,
+    "targets": 24
+   },
+   "SHARED": {
+    "arm": "SHARED",
+    "coverage": 0.25,
+    "unique": 86,
+    "library": 96,
+    "proposals": 96,
+    "concentration": 0.1609,
+    "referenced": 87,
+    "targets": 24
+   },
+   "SHARED_EXPLORE": {
+    "arm": "SHARED_EXPLORE",
+    "coverage": 0.5,
+    "unique": 85,
+    "library": 96,
+    "proposals": 96,
+    "concentration": 0.2143,
+    "referenced": 42,
+    "targets": 24
+   }
+  },
+  "replication": {
+   "ISOLATED": {
+    "arm": "ISOLATED",
+    "coverage": 0.2917,
+    "unique": 88,
+    "library": 96,
+    "proposals": 96,
+    "concentration": 0.1622,
+    "referenced": 74,
+    "targets": 24
+   },
+   "SHARED": {
+    "arm": "SHARED",
+    "coverage": 0.375,
+    "unique": 91,
+    "library": 96,
+    "proposals": 96,
+    "concentration": 0.2222,
+    "referenced": 99,
+    "targets": 24
+   },
+   "SHARED_EXPLORE": {
+    "arm": "SHARED_EXPLORE",
+    "coverage": 0.375,
+    "unique": 76,
+    "library": 96,
+    "proposals": 96,
+    "concentration": 0.2857,
+    "referenced": 42,
+    "targets": 24
+   }
+  }
+ },
+ "limits": [
+  "Constructed Z/64 macro microcosm; deterministic, not LLM agents.",
+  "Coverage is membership of 24 held-out three-op behaviours, not task solving.",
+  "Concentration counts reference tokens in proposals, not agent beliefs.",
+  "One host; two salts; no external reviewer.",
+  "not general RSI, not AGI; AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL."
+ ],
+ "salts_commitment": "85a87fa4777906ecfc21f215115708b8e7c14219a409d4a3c8d92d203be2b8e2",
+ "counts": {
+  "arms": 3,
+  "agents": 4,
+  "generations": 4,
+  "proposals_per_agent": 6,
+  "salts": 2
+ },
+ "deviations": []
+}

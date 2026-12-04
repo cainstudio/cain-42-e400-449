@@ -1,0 +1,279 @@
+{
+ "schema": "cain42.e401.public_check.v1",
+ "generated_at": "2026-11-26T20:46:29Z",
+ "checks": [
+  {
+   "check": "seal allowed",
+   "ok": true,
+   "detail": "OMEGA-000000469"
+  },
+  {
+   "check": "clawx-site page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site snapshot merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site snapshot instances",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site snapshot chain",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site snapshot revocation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site snapshot selection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site tamper",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend snapshot merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend snapshot instances",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend snapshot chain",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend snapshot revocation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend snapshot selection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend tamper",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space snapshot merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space snapshot instances",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space snapshot chain",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space snapshot revocation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space snapshot selection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space tamper",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "index.html in the top stack under the portal",
+   "ok": true,
+   "detail": "[('e398q', '475'), ('e402c', '474'), ('e401m', '473'), ('e402r', '472'), ('e401', '469'), ('e400c', '467')]"
+  },
+  {
+   "check": "index.html newest-first",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "index.html under the portal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "index.html block content",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "index.html in the top stack under the portal",
+   "ok": true,
+   "detail": "[('e402c', '474'), ('e401m', '473'), ('e402r', '472'), ('e398q', '470'), ('e401', '469'), ('e400c', '467')]"
+  },
+  {
+   "check": "index.html newest-first",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "index.html under the portal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "index.html block content",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mcpgate_home.html in the top stack under the portal",
+   "ok": true,
+   "detail": "[('e398q', '475'), ('e402c', '474'), ('e401m', '473'), ('e402r', '472'), ('e401', '469'), ('e400c', '467')]"
+  },
+  {
+   "check": "mcpgate_home.html newest-first",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mcpgate_home.html under the portal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mcpgate_home.html block content",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "claim C-E401",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site AGI index",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site history",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site llms",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clawx-site changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend AGI index",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend history",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend llms",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frontend changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space AGI index",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space history",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space llms",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "huggingface-space changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "live https://cainstudio.online/e401.html",
+   "ok": true,
+   "detail": "HTTP 200"
+  },
+  {
+   "check": "live https://mcpgate.online/e401.html",
+   "ok": true,
+   "detail": "HTTP 200"
+  },
+  {
+   "check": "live https://clawx.click/e401.html",
+   "ok": true,
+   "detail": "HTTP 200"
+  },
+  {
+   "check": "live https://vicentenoriega-cain-42.static.hf.space/e401.html",
+   "ok": true,
+   "detail": "HTTP 200"
+  }
+ ],
+ "passed": 54,
+ "total": 54,
+ "all_pass": true
+}

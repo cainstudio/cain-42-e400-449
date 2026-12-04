@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS status line\nPASS manifest schema\nPASS manifest evolution\nPASS manifest label\nPASS salt commitment\nPASS salts revealed\nPASS manifest signature\nPASS file hashes \u00b7 14 files\nPASS merkle root\nPASS episode count \u00b7 576\nPASS all chains valid\nPASS no authority from memory\nPASS no model calls\nPASS arm summaries recomputed\nPASS H1 recompute\nPASS H2 recompute\nPASS H3 recompute\nPASS H4 recompute\nPASS H5 recompute\nPASS H6 recompute\nPASS verdict recompute \u00b7 NEGATIVE_KNOWLEDGE_AUDITOR_QUORUM_SUPPORTED\nPASS single admits the lone poison\nPASS one auditor falls to a colluding auditor\nPASS unanimous-2 refutes a colluding auditor\nPASS unanimous-3 survives two colluders\nPASS clean worlds never quarantined by poison\nPASS reported rates match rows \u00b7 []\nPASS H4 field\nPASS external review blocked\nPASS engine source withheld \u00b7 []\n\n31/31 checks passed\nRecord-level verification: the search engine is not re-executed (source withheld).\nAGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "passed": true
+}

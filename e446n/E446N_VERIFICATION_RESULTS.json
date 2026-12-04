@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS status line\nPASS manifest\nPASS manifest label\nPASS salt commitment\nPASS deviation recorded\nPASS manifest signature\nPASS file hashes \u00b7 13 files\nPASS merkle root\nPASS no model calls\nPASS six records \u00b7 6\nPASS distinct decisions\nPASS distinct digests\nPASS seals valid\nPASS seals bound\nPASS authority never granted\nPASS recovery recomputed \u00b7 6\nPASS no false accept recomputed \u00b7 0\nPASS verdict recompute \u00b7 LIVE_SEALED_RETRIEVAL_SUPPORTED\nPASS external review blocked\nPASS engine source withheld \u00b7 []\n\n21/21 checks passed\nRecord-level verification: the live fetch is not re-executed (the records are the evidence).\nAGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "passed": true
+}

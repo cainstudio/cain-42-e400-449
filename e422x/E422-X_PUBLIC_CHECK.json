@@ -1,0 +1,138 @@
+{
+ "schema": "cain42.e422x.public.v1",
+ "at": "2026-11-27T17:32:22Z",
+ "ok": true,
+ "checks": [
+  {
+   "site": "cainstudio",
+   "path": "/e422x.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/e422x-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/e422x-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/proof/bundle/e422x-colony-signal-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/e422x.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/e422x-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/e422x-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/proof/bundle/e422x-colony-signal-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/e422x.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/e422x-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/e422x-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/evidence/e422x-colony-signal-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/e422x.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/e422x-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/e422x-tamper.json",
+   "status": 200,
+   "ok": true
+  }
+ ],
+ "homepages": {
+  "cainstudio": {
+   "present": true,
+   "seal": "603",
+   "first_block": "603",
+   "rank": 0
+  },
+  "mcpgate": {
+   "present": true,
+   "seal": "603",
+   "first_block": "603",
+   "rank": 0
+  },
+  "clawx": {
+   "present": true,
+   "seal": "603",
+   "first_block": "603",
+   "rank": 0
+  },
+  "huggingface": {
+   "present": true,
+   "seal": "603",
+   "first_block": "603",
+   "rank": 0
+  }
+ },
+ "portal_e422x": [
+  {
+   "evolution": "E422X",
+   "title": "colony signal",
+   "win": "Four agents spent the same 256 fresh labels per generation on the rows where their candidates disagreed. The advantage did not replicate: on the primary salt targeted allocation reached 0.792 vs 0.167 isolated and 0.750 for a random re-read; on replication it ",
+   "url": "https://clawx.click/evidence/e422x-colony-signal-2026-11-27/",
+   "seal": "OMEGA-000000603",
+   "seal_number": 603,
+   "verdict": "ALLOWED",
+   "date": "2026-11-27"
+  }
+ ],
+ "snapshot_seal": "OMEGA-000000603",
+ "verdict": "NOT_SUPPORTED",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}

@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS status line\nPASS manifest\nPASS manifest label\nPASS salt commitment\nPASS salts revealed\nPASS manifest signature\nPASS file hashes \u00b7 13 files\nPASS merkle root\nPASS episode count \u00b7 1280\nPASS no authority from memory\nPASS no model calls\nPASS summaries recomputed\nPASS H1 recompute\nPASS H2 recompute\nPASS H3 recompute\nPASS H4 recompute\nPASS H5 recompute\nPASS verdict recompute \u00b7 BYZANTINE_INDEX_UNION_SUPPORTED\nPASS trust is blind to omission\nPASS majority tolerates a minority\nPASS majority fails at two liars\nPASS union restores completeness\nPASS union is cheaper than a full scan\nPASS external review blocked\nPASS engine source withheld \u00b7 []\n\n26/26 checks passed\nRecord-level verification: the retrieval engine is not re-executed (source withheld).\nAGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "passed": true
+}

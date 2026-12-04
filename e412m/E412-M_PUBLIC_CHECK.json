@@ -1,0 +1,120 @@
+{
+ "schema": "cain42.e412m.public.v1",
+ "at": "2026-11-27T13:47:50Z",
+ "ok": true,
+ "checks": [
+  {
+   "site": "cainstudio",
+   "path": "/e412m.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/e412m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/e412m-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/proof/bundle/e412m-verified-memory-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/e412m.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/e412m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/e412m-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/proof/bundle/e412m-verified-memory-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/e412m.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/e412m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/e412m-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/evidence/e412m-verified-memory-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/e412m.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/e412m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/e412m-tamper.json",
+   "status": 200,
+   "ok": true
+  }
+ ],
+ "homepages": {
+  "cainstudio": {
+   "present": true,
+   "seal": "560",
+   "first_block": "571",
+   "rank": 8
+  },
+  "mcpgate": {
+   "present": true,
+   "seal": "560",
+   "first_block": "571",
+   "rank": 8
+  },
+  "clawx": {
+   "present": true,
+   "seal": "560",
+   "first_block": "571",
+   "rank": 8
+  }
+ },
+ "snapshot_seal": "OMEGA-000000560",
+ "verdict": "PARTIAL",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}

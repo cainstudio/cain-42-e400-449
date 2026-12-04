@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS files\nPASS hashes\nPASS merkle\nPASS merkle file\nPASS signature\nPASS freeze\nPASS salts\nPASS source withheld\nPASS rows\nPASS verdict\nPASS headline\nPASS chain\nPASS chain file\nPASS law\nPASS finding\nPASS report verdict\nPASS public summary\nPASS acceptance\nPASS deviations\nPASS resources\n21/21 checks passed",
+ "passed": true
+}

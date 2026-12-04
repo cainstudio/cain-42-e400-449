@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS no_engine_source_leak: py=['verify_e416r_offline.py']\nPASS manifest_mirror_match: MANIFEST match\nPASS file_hashes_match: files=17\nPASS merkle_root_match: 1f93eb05be5fa762\nPASS signed_body_canonical: canonical\nPASS manifest_signature_valid: e31b94c6facf518e\nPASS prereg_freeze_hash: c401e14cceff5a97\nPASS salt_commitments_match: primary+replication\nPASS cross_host_remote_epochs_valid: remote_rows=286, 8 PBFT epochs\nPASS all_promoted_pipelines_ast_safe: 160 pipelines AST-checked\nPASS sealed_python_reexecution_exact: python_evals=6400\nPASS paired_statistics_exact: 6 paired sign tests\nPASS hypotheses_match_recomputation: 7 hypotheses\nPASS verdict_matches_rule: GOVERNED_CODE_RSI_CROSSHOST_SUPPORTED\nPASS headline_consistent: headline\nPASS law_no_authority_from_memory: law\nPASS zero_model_calls: 0 calls\nPASS external_review_honest: NOT_OBTAINED\nPASS acceptance_registry_consistent: acceptance\nPASS final_report_consistent: final report\nPASS public_summary_consistent: public summary\n21/21 checks passed",
+ "passed": true
+}

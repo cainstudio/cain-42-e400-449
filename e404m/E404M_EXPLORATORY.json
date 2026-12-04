@@ -1,0 +1,53 @@
+{
+ "label": "EXPLORATORY \u2014 derived after the sealed run, not a preregistered hypothesis",
+ "false_accepts_total": 4,
+ "false_accepts_by_arm": {
+  "primary|PERMANENT|drift": 0,
+  "primary|PERMANENT|static": 0,
+  "primary|LEASE|drift": 0,
+  "primary|LEASE|static": 0,
+  "primary|ISOLATED|drift": 1,
+  "primary|ISOLATED|static": 0,
+  "replication|PERMANENT|drift": 0,
+  "replication|PERMANENT|static": 2,
+  "replication|LEASE|drift": 0,
+  "replication|LEASE|static": 0,
+  "replication|ISOLATED|drift": 1,
+  "replication|ISOLATED|static": 0
+ },
+ "false_accept_rows": [
+  [
+   "primary",
+   "ISOLATED",
+   "drift",
+   "atlas",
+   4,
+   "majority"
+  ],
+  [
+   "replication",
+   "ISOLATED",
+   "drift",
+   "atlas",
+   3,
+   "majority"
+  ],
+  [
+   "replication",
+   "PERMANENT",
+   "static",
+   "atlas",
+   3,
+   "agree2"
+  ],
+  [
+   "replication",
+   "PERMANENT",
+   "static",
+   "delphi",
+   3,
+   "majority"
+  ]
+ ],
+ "note": "The four false accepts occurred in the ISOLATED control (2) and in a static PERMANENT control (2), not in a drifted memory arm. They are the published E281 learner's sampled-audit limit (E283/E286): a near-miss rule can pass a short audit. The memory's own integrity probes all passed."
+}

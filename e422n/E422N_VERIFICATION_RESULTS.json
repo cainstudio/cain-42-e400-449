@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS status line\nPASS manifest schema\nPASS manifest evolution\nPASS manifest label\nPASS salt commitment \u00b7 3b715a3966432dd7\nPASS salts revealed\nPASS manifest signature\nPASS file hashes \u00b7 14 files\nPASS merkle root \u00b7 a7d54b9770eddf4e\nPASS episode count \u00b7 288\nPASS episode schema \u00b7 all chains ok\nPASS no authority from memory\nPASS no model calls\nPASS arm summaries recomputed\nPASS H1 recompute \u00b7 ratio 0.626\nPASS H2 recompute\nPASS H3 recompute \u00b7 0.000/1.000\nPASS H4 recompute\nPASS H5 recompute\nPASS H6 recompute\nPASS verdict recompute \u00b7 PARTIAL\nPASS neg_unverified admits the poison\nPASS neg_reaudit catches the poison\nPASS neg_reaudit clean never poisoned\nPASS external review blocked\nPASS engine source withheld \u00b7 []\nPASS no evidence of a paid model\n\n28/28 checks passed\nRecord-level verification: the search engine is not re-executed (source withheld).\nAGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "passed": true
+}

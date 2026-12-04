@@ -1,0 +1,138 @@
+{
+ "schema": "cain42.e445m.public.v1",
+ "at": "2026-11-27T20:06:41Z",
+ "ok": true,
+ "checks": [
+  {
+   "site": "cainstudio",
+   "path": "/e445m.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/e445m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/e445m-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/proof/bundle/e445m-capability-gate-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/e445m.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/e445m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/e445m-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/proof/bundle/e445m-capability-gate-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/e445m.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/e445m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/e445m-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/evidence/e445m-capability-gate-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/e445m.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/e445m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/e445m-tamper.json",
+   "status": 200,
+   "ok": true
+  }
+ ],
+ "homepages": {
+  "cainstudio": {
+   "present": true,
+   "seal": "636",
+   "first": "636",
+   "rank": 0
+  },
+  "mcpgate": {
+   "present": true,
+   "seal": "636",
+   "first": "636",
+   "rank": 0
+  },
+  "clawx": {
+   "present": true,
+   "seal": "636",
+   "first": "636",
+   "rank": 0
+  },
+  "huggingface": {
+   "present": true,
+   "seal": "636",
+   "first": "636",
+   "rank": 0
+  }
+ },
+ "portal": [
+  {
+   "evolution": "E436D",
+   "title": "mdd gate",
+   "win": "A portfolio of tied reading families compounded 0.625 \u2192 0.875 (primary) and 0.625 \u2192 0.917 (replication) on a six-regime task where one winner stayed at 0.458. A pre-specified minimum detectable difference, gated on the observable identification rate, held the ",
+   "url": "https://clawx.click/evidence/e436d-mdd-gate-2026-11-27/",
+   "seal": "OMEGA-000000626",
+   "seal_number": 626,
+   "verdict": "ALLOWED",
+   "date": "2026-11-27"
+  }
+ ],
+ "seal": "OMEGA-000000636",
+ "verdict": "PARTIAL",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}
